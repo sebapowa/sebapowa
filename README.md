@@ -66,6 +66,10 @@ Varias colecciones, al completarlas, te regalan un edificio especial.
 
 <img src="powacarsbattle/barrio.jpg" alt="Barrio en maqueta sobre una mesa, con calles, casas, una cancha y autos paseando" width="100%">
 
+¿Te salió un auto repetido? Va al almacén, y vos decidís: venderlo por monedas o desarmarlo para usar sus partes.
+
+<img src="powacarsbattle/almacen.jpg" alt="El almacén de repetidos, con los botones para usar, vender o desarmar cada auto, al lado del barrio" width="100%">
+
 ## Mucho para hacer
 
 <table>
@@ -90,7 +94,7 @@ Varias colecciones, al completarlas, te regalan un edificio especial.
 ## Se juega con lo que tengas
 
 Mando con gatillo, teclado o mouse: con la tecla suave o el pedal en pantalla, las curvas se doman igual.
-O en automático, y mirás la carrera.
+O en automático, y mirás la carrera a velocidad x1, x2 o x3.
 
 ## Cómo se instala
 
