@@ -16,20 +16,53 @@ Gratis · un solo archivo · se instala y se actualiza solo
 ## Armá la pista y largá
 
 Rectas, curvas, rampas, loops, saltos y lanzadores: cada pieza encastra con la otra, y la pista se cambia cuando quieras.
-También hay 32 circuitos listos para correr, y pistas de 3 y 4 carriles para carreras de hasta 4 autos.
+También hay 54 circuitos listos para correr, y pistas de 3 y 4 carriles para carreras de hasta 4 autos.
 
 <img src="powacarsbattle/pista.jpg" alt="Pista de cuatro carriles armada sobre el pasto, vista desde arriba" width="100%">
 
-## 61 autos para coleccionar
+## Stunts de todo tipo
+
+Doble loop, tirabuzón, paredón, caracol, puente levadizo, aro de fuego y un yacaré que muerde.
+Cada uno tiene su maña: algunos piden envión, otros paciencia.
+
+<img src="powacarsbattle/stunts.jpg" alt="Dos autos boca abajo adentro del tirabuzón, en la playa" width="100%">
+
+<table>
+<tr>
+<td width="50%"><img src="powacarsbattle/yacare.jpg" alt="Dos autos entrando en la boca abierta de un yacaré de juguete"><br><b>El Yacaré:</b> pasá con la boca abierta.</td>
+<td width="50%"><img src="powacarsbattle/paredon.jpg" alt="Dos autos corriendo de costado por una pared inclinada"><br><b>El Paredón:</b> a fondo, o te resbalás.</td>
+</tr>
+</table>
+
+## Misiones
+
+24 desafíos de ocho tipos, con estrellas y récords, contra la IA o de a dos.
+
+<img src="powacarsbattle/misiones.jpg" alt="La pantalla de Misiones, con los ocho tipos y sus estrellas" width="100%">
+
+<table>
+<tr>
+<td width="33%"><img src="powacarsbattle/picada.jpg" alt="Picada de noche entre luces de neón, llegando a la meta"><br><b>Picada:</b> esperá el verde y poné bien los cambios.</td>
+<td width="33%"><img src="powacarsbattle/salto.jpg" alt="Un auto saltando sobre una fila de colectivos en la playa"><br><b>Salto en largo:</b> por arriba de los bondis.</td>
+<td width="33%"><img src="powacarsbattle/embocar.jpg" alt="Un auto en el centro de un blanco, después de pasar por el aro de fuego"><br><b>Embocar:</b> por el aro de fuego y al centro.</td>
+</tr>
+</table>
+
+## 87 autos para coleccionar
 
 De fórmulas y clásicos nacionales a un colectivo fileteado, un yacaré y un mate con ruedas.
 Salen en sobres y latas, o se los ganás a tus rivales.
 
 <img src="powacarsbattle/autos.jpg" alt="Doce de los autos del juego, con su nombre y su rareza" width="100%">
 
+Y 26 clásicos con carrocería propia: europeos, de barrio, americanos y japoneses.
+
+<img src="powacarsbattle/autos_nuevos.jpg" alt="Dieciséis de los autos nuevos, con su nombre y su rareza" width="100%">
+
 ## Tu colección vive en un barrio
 
 Una maqueta para armar con calles, casas y negocios, donde tus autos salen a pasear de día y de noche.
+Varias colecciones, al completarlas, te regalan un edificio especial.
 
 <img src="powacarsbattle/barrio.jpg" alt="Barrio en maqueta sobre una mesa, con calles, casas, una cancha y autos paseando" width="100%">
 
