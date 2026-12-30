@@ -16,26 +16,36 @@ Gratis · un solo archivo · se instala y se actualiza solo
 ## Armá la pista y largá
 
 Rectas, curvas, rampas, loops, saltos y lanzadores: cada pieza encastra con la otra, y la pista se cambia cuando quieras.
-También hay 12 circuitos listos para correr, y pistas de 3 y 4 carriles para carreras de hasta 4 autos.
+También hay 32 circuitos listos para correr, y pistas de 3 y 4 carriles para carreras de hasta 4 autos.
 
 <img src="powacarsbattle/pista.jpg" alt="Pista de cuatro carriles armada sobre el pasto, vista desde arriba" width="100%">
 
-## 57 autos para coleccionar
+## 61 autos para coleccionar
 
-De fórmulas y clásicos a un colectivo fileteado, un yacaré y un mate con ruedas.
+De fórmulas y clásicos nacionales a un colectivo fileteado, un yacaré y un mate con ruedas.
 Salen en sobres y latas, o se los ganás a tus rivales.
 
 <img src="powacarsbattle/autos.jpg" alt="Doce de los autos del juego, con su nombre y su rareza" width="100%">
+
+## Tu colección vive en un barrio
+
+Una maqueta para armar con calles, casas y negocios, donde tus autos salen a pasear de día y de noche.
+
+<img src="powacarsbattle/barrio.jpg" alt="Barrio en maqueta sobre una mesa, con calles, casas, una cancha y autos paseando" width="100%">
 
 ## Mucho para hacer
 
 <table>
 <tr>
-<td width="50%"><img src="powacarsbattle/taller.jpg" alt="El Taller, con un auto y sus accesorios"><br><b>Taller:</b> 32 accesorios, y tu propio auto armado de cero.</td>
-<td width="50%"><img src="powacarsbattle/dos_jugadores.jpg" alt="Dos jugadores en pantalla partida"><br><b>Dos jugadores en la misma PC:</b> uno contra otro, o juntos contra la IA.</td>
+<td width="50%"><img src="powacarsbattle/taller.jpg" alt="El Taller, con un auto, su nivel y sus accesorios"><br><b>Taller:</b> tus autos suben de nivel y les ponés turbo, frenos, alerones y más: 46 accesorios.</td>
+<td width="50%"><img src="powacarsbattle/pintura.jpg" alt="La pintura del Taller, con sus paletas de colores"><br><b>Pintura:</b> seis paletas de colores, y tu propio auto armado de cero.</td>
 </tr>
 <tr>
+<td><img src="powacarsbattle/dos_jugadores.jpg" alt="Dos jugadores en pantalla partida"><br><b>Dos jugadores en la misma PC:</b> uno contra otro, o juntos contra la IA.</td>
 <td><img src="powacarsbattle/historia.jpg" alt="El modo Historia, con el camino de rivales"><br><b>Historia:</b> 28 rivales y un papelito firmado por La Sombra.</td>
+</tr>
+<tr>
+<td><img src="powacarsbattle/barrio_noche.jpg" alt="El barrio de noche, con las luces prendidas"><br><b>De noche,</b> el barrio prende las luces.</td>
 <td><img src="powacarsbattle/lugar_neon.jpg" alt="Una pista en un salón de fichines con luces de neón"><br><b>8 escenarios:</b> del living a los fichines.</td>
 </tr>
 <tr>
@@ -43,6 +53,11 @@ Salen en sobres y latas, o se los ganás a tus rivales.
 <td><img src="powacarsbattle/lugar_terraza.jpg" alt="Una pista en una terraza al atardecer, con un gato"></td>
 </tr>
 </table>
+
+## Se juega con lo que tengas
+
+Mando con gatillo, teclado o mouse: con la tecla suave o el pedal en pantalla, las curvas se doman igual.
+O en automático, y mirás la carrera.
 
 ## Cómo se instala
 
