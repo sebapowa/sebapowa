@@ -34,6 +34,16 @@ Cada uno tiene su maña: algunos piden envión, otros paciencia.
 </tr>
 </table>
 
+## La Copa PoWa
+
+Torneo de ocho autos, con cuartos, semifinal y final. Una derrota y quedás afuera.
+
+<img src="powacarsbattle/copa.jpg" alt="Las llaves de la Copa, con la final por correrse" width="100%">
+
+Hay copas de Bronce, Plata y Oro, y cada una tiene un auto bañado en metal que no sale en ningún sobre.
+
+<img src="powacarsbattle/copa_premios.jpg" alt="Las tres copas con sus autos de premio" width="100%">
+
 ## Misiones
 
 24 desafíos de ocho tipos, con estrellas y récords, contra la IA o de a dos.
