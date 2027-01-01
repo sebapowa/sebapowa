@@ -16,9 +16,13 @@ Gratis · un solo archivo · se instala y se actualiza solo
 ## Armá la pista y largá
 
 Rectas, curvas, rampas, loops, saltos y lanzadores: cada pieza encastra con la otra, y la pista se cambia cuando quieras.
-También hay 62 circuitos listos para correr, y pistas de 3 y 4 carriles para carreras de hasta 4 autos.
+También hay 64 circuitos listos para correr, y pistas de 3 y 4 carriles para carreras de hasta 4 autos.
 
 <img src="powacarsbattle/pista.jpg" alt="Pista de cuatro carriles armada sobre el pasto, vista desde arriba" width="100%">
+
+En cada vuelta los autos cambian de carril, así nadie corre siempre por adentro. Si dos se van a tocar, uno se hace transparente y pasa.
+
+<img src="powacarsbattle/cambio.jpg" alt="Cuatro autos cambiando de carril: el rojo y el verde, transparentes, se atraviesan antes de un salto" width="100%">
 
 Y se decora: tribunas con público, boxes, torre, podio, carteles, árboles y un puesto de choripanes.
 
@@ -34,6 +38,7 @@ Tierra, barro, lomas y vados con agua. Cada piso pide otro auto y otras gomas.
 
 Doble loop, tirabuzón, paredón, caracol, puente levadizo, aro de fuego y un yacaré que muerde.
 Cada uno tiene su maña: algunos piden envión, otros paciencia.
+El loop, el salto y el lanzador también vienen para 3 y 4 autos a la vez.
 
 <img src="powacarsbattle/stunts.jpg" alt="Dos autos boca abajo adentro del tirabuzón, en la playa" width="100%">
 
