@@ -16,7 +16,7 @@ Gratis · un solo archivo · se instala y se actualiza solo
 ## Armá la pista y largá
 
 Rectas, curvas, rampas, loops, saltos y lanzadores: cada pieza encastra con la otra, y la pista se cambia cuando quieras.
-También hay 60 circuitos listos para correr, y pistas de 3 y 4 carriles para carreras de hasta 4 autos.
+También hay 62 circuitos listos para correr, y pistas de 3 y 4 carriles para carreras de hasta 4 autos.
 
 <img src="powacarsbattle/pista.jpg" alt="Pista de cuatro carriles armada sobre el pasto, vista desde arriba" width="100%">
 
@@ -53,6 +53,17 @@ Torneo de ocho autos, con cuartos, semifinal y final, cada carrera en una pista 
 Hay copas de Bronce, Plata y Oro, y cada una tiene un auto bañado en metal que no sale en ningún sobre.
 
 <img src="powacarsbattle/copa_premios.jpg" alt="Las tres copas con sus autos de premio" width="100%">
+
+## La Temporada
+
+Un campeonato de diez fechas contra los mismos rivales, con tabla de puntos, ascensos y circuitos de asfalto, rally y stunts.
+En cada fecha elegís qué auto llevar y con qué gomas.
+
+<img src="powacarsbattle/temporada.jpg" alt="La tabla de posiciones, el calendario de diez fechas y la carrera que toca" width="100%">
+
+También de a dos: una fecha cada uno, hasta que el calendario los cruza.
+
+<img src="powacarsbattle/temporada_dos.jpg" alt="La quinta fecha, en la que se enfrentan los dos jugadores" width="100%">
 
 ## Todos los días, un desafío
 
