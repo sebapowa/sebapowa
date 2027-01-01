@@ -114,9 +114,13 @@ Varias colecciones, al completarlas, te regalan un edificio especial.
 
 <img src="powacarsbattle/barrio.jpg" alt="Barrio en maqueta sobre una mesa, con calles, casas, una cancha y autos paseando" width="100%">
 
-¿Te salió un auto repetido? Va al almacén, y vos decidís: venderlo por monedas o desarmarlo para usar sus partes.
+¿Te salió un auto repetido? Va al almacén, y vos decidís: venderlo por monedas, desarmarlo para usar sus partes o canjearlo.
 
 <img src="powacarsbattle/almacen.jpg" alt="El almacén de repetidos, con los botones para usar, vender o desarmar cada auto, al lado del barrio" width="100%">
+
+Con tres repetidos te llevás uno que te falta; con cinco, el que elijas. Y cada día un coleccionista del barrio busca uno de los tuyos y te ofrece otro a cambio.
+
+<img src="powacarsbattle/canje.jpg" alt="El canje: los repetidos, la bandeja con los cinco que se entregan y el coleccionista del día" width="100%">
 
 ## Mucho para hacer
 
