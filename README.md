@@ -82,7 +82,7 @@ Un circuito, un auto prestado y tres metas. Si cumplís varios días seguidos, h
 
 24 desafíos de ocho tipos, con estrellas y récords, contra la IA o de a dos.
 
-<img src="powacarsbattle/misiones.jpg" alt="La pantalla de Misiones, con los ocho tipos y sus estrellas" width="100%">
+<img src="powacarsbattle/misiones.jpg" alt="La pantalla de Misiones, con las estrellas de cada una y el video de la elegida" width="100%">
 
 <table>
 <tr>
