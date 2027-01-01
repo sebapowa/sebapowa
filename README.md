@@ -16,9 +16,19 @@ Gratis · un solo archivo · se instala y se actualiza solo
 ## Armá la pista y largá
 
 Rectas, curvas, rampas, loops, saltos y lanzadores: cada pieza encastra con la otra, y la pista se cambia cuando quieras.
-También hay 54 circuitos listos para correr, y pistas de 3 y 4 carriles para carreras de hasta 4 autos.
+También hay 60 circuitos listos para correr, y pistas de 3 y 4 carriles para carreras de hasta 4 autos.
 
 <img src="powacarsbattle/pista.jpg" alt="Pista de cuatro carriles armada sobre el pasto, vista desde arriba" width="100%">
+
+Y se decora: tribunas con público, boxes, torre, podio, carteles, árboles y un puesto de choripanes.
+
+<img src="powacarsbattle/decorado.jpg" alt="Un circuito en forma de ocho rodeado de tribunas, carpas y árboles de juguete" width="100%">
+
+## Rally
+
+Tierra, barro, lomas y vados con agua. Cada piso pide otro auto y otras gomas.
+
+<img src="powacarsbattle/rally.jpg" alt="Dos monster trucks cruzando un vado con agua a la par" width="100%">
 
 ## Stunts de todo tipo
 
@@ -36,13 +46,26 @@ Cada uno tiene su maña: algunos piden envión, otros paciencia.
 
 ## La Copa PoWa
 
-Torneo de ocho autos, con cuartos, semifinal y final. Una derrota y quedás afuera.
+Torneo de ocho autos, con cuartos, semifinal y final, cada carrera en una pista y un piso distintos. Una derrota y quedás afuera.
 
 <img src="powacarsbattle/copa.jpg" alt="Las llaves de la Copa, con la final por correrse" width="100%">
 
 Hay copas de Bronce, Plata y Oro, y cada una tiene un auto bañado en metal que no sale en ningún sobre.
 
 <img src="powacarsbattle/copa_premios.jpg" alt="Las tres copas con sus autos de premio" width="100%">
+
+## Todos los días, un desafío
+
+Un circuito, un auto prestado y tres metas. Si cumplís varios días seguidos, hay sobres y latas de premio.
+
+<img src="powacarsbattle/desafio.jpg" alt="La pantalla del desafío del día, con sus metas y la racha" width="100%">
+
+<table>
+<tr>
+<td width="50%"><img src="powacarsbattle/repeticion.jpg" alt="La repetición de una carrera, con el auto rojo en una curva de tierra"><br><b>Repetición:</b> en cámara lenta y desde cuatro cámaras.</td>
+<td width="50%"><img src="powacarsbattle/fantasma.jpg" alt="Un auto amarillo corriendo contra un fantasma celeste"><br><b>Tu fantasma:</b> corré contra tu mejor vuelta.</td>
+</tr>
+</table>
 
 ## Misiones
 
@@ -58,7 +81,7 @@ Hay copas de Bronce, Plata y Oro, y cada una tiene un auto bañado en metal que 
 </tr>
 </table>
 
-## 87 autos para coleccionar
+## 94 autos para coleccionar
 
 De fórmulas y clásicos nacionales a un colectivo fileteado, un yacaré y un mate con ruedas.
 Salen en sobres y latas, o se los ganás a tus rivales.
@@ -68,6 +91,10 @@ Salen en sobres y latas, o se los ganás a tus rivales.
 Y 26 clásicos con carrocería propia: europeos, de barrio, americanos y japoneses.
 
 <img src="powacarsbattle/autos_nuevos.jpg" alt="Dieciséis de los autos nuevos, con su nombre y su rareza" width="100%">
+
+Y siete monster trucks de invento propio, los reyes del barro.
+
+<img src="powacarsbattle/barro.jpg" alt="Un monster truck con forma de tatú y otro con forma de carroza, en el barro" width="100%">
 
 ## Tu colección vive en un barrio
 
@@ -84,7 +111,7 @@ Varias colecciones, al completarlas, te regalan un edificio especial.
 
 <table>
 <tr>
-<td width="50%"><img src="powacarsbattle/taller.jpg" alt="El Taller, con un auto, su nivel y sus accesorios"><br><b>Taller:</b> tus autos suben de nivel y les ponés turbo, frenos, alerones y más: 46 accesorios.</td>
+<td width="50%"><img src="powacarsbattle/taller.jpg" alt="El Taller, con un auto, su nivel y sus accesorios"><br><b>Taller:</b> tus autos suben de nivel y les ponés turbo, frenos, alerones y más: 51 accesorios.</td>
 <td width="50%"><img src="powacarsbattle/pintura.jpg" alt="La pintura del Taller, con sus paletas de colores"><br><b>Pintura:</b> seis paletas de colores, y tu propio auto armado de cero.</td>
 </tr>
 <tr>
