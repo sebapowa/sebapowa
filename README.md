@@ -76,6 +76,14 @@ También de a dos: una fecha cada uno, hasta que el calendario los cruza.
 
 <img src="powacarsbattle/temporada_dos.jpg" alt="La quinta fecha, en la que se enfrentan los dos jugadores" width="100%">
 
+## Categorías
+
+En la Copa y en la Temporada te podés anotar libre, con cualquier auto, o en una categoría con límite: Barrio, para que los más humildes compitan
+entre ellos, Club y Nacional. También hay de Criollos, Americanos, Japoneses, Rally, Ruedas grandes y Asfalto. Si un auto mejorado se pasa del
+límite, corre con brida: unos puntos menos, y todos parejos.
+
+<img src="powacarsbattle/categorias.jpg" alt="La Copa en la categoría Barrio, con un auto de premio en cada una" width="100%">
+
 ## Todos los días, un desafío
 
 Un circuito, un auto prestado y tres metas. Si cumplís varios días seguidos, hay sobres y latas de premio.
