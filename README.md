@@ -61,7 +61,8 @@ Torneo de ocho autos, con cuartos, semifinal y final, cada carrera en una pista 
 
 <img src="powacarsbattle/copa.jpg" alt="Las llaves de la Copa, con la final por correrse" width="100%">
 
-Hay copas de Bronce, Plata y Oro, y cada una tiene un auto bañado en metal que no sale en ningún sobre.
+Hay copas de Bronce, Plata y Oro, y cada una tiene un auto bañado en metal que no sale en ningún sobre. Una vez ganado, el premio
+cambia por otro auto cada vez.
 
 <img src="powacarsbattle/copa_premios.jpg" alt="Las tres copas con sus autos de premio" width="100%">
 
@@ -79,7 +80,7 @@ También de a dos: una fecha cada uno, hasta que el calendario los cruza.
 ## Categorías
 
 En la Copa y en la Temporada te podés anotar libre, con cualquier auto, o en una categoría con límite: Barrio, para que los más humildes compitan
-entre ellos, Club y Nacional. También hay de Criollos, Americanos, Japoneses, Rally, Ruedas grandes y Asfalto. Si un auto mejorado se pasa del
+entre ellos, Club y Nacional. También hay de Criollos, Americanos, Japoneses, Europeos, Rally, Ruedas grandes y Asfalto. Si un auto mejorado se pasa del
 límite, corre con brida: unos puntos menos, y todos parejos.
 
 <img src="powacarsbattle/categorias.jpg" alt="La Copa en la categoría Barrio, con un auto de premio en cada una" width="100%">
@@ -111,7 +112,7 @@ Un circuito, un auto prestado y tres metas. Si cumplís varios días seguidos, h
 </tr>
 </table>
 
-## 170 autos para coleccionar
+## 186 autos para coleccionar
 
 De fórmulas y clásicos nacionales a un colectivo fileteado, un yacaré y un mate con ruedas.
 Salen en sobres y latas, o se los ganás a tus rivales.
@@ -138,9 +139,13 @@ Los que no aflojan: los de veinticuatro horas y los musculosos.
 
 <img src="powacarsbattle/autos_horas.jpg" alt="Dieciséis autos nuevos, de carreras de veinticuatro horas y musculosos americanos, con su nombre y su rareza" width="100%">
 
-Y los de la cuadra, con los que se hicieron famosos en el cine.
+Los de la cuadra, con los que se hicieron famosos en el cine.
 
 <img src="powacarsbattle/autos_cuadra.jpg" alt="Dieciséis autos nuevos, los de la vereda de enfrente y los del cine, con su nombre y su rareza" width="100%">
+
+Y los clásicos brasileños, con los compactos europeos más picantes.
+
+<img src="powacarsbattle/autos_playa.jpg" alt="Dieciséis autos nuevos, clásicos brasileños y compactos europeos, con su nombre y su rareza" width="100%">
 
 Y siete monster trucks de invento propio, los reyes del barro.
 
