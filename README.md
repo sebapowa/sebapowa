@@ -16,7 +16,7 @@ Gratis · un solo archivo · se instala y se actualiza solo
 ## Armá la pista y largá
 
 Rectas, curvas, rampas, loops, saltos y lanzadores: cada pieza encastra con la otra, y la pista se cambia cuando quieras.
-También hay 64 circuitos listos para correr, y pistas de 3 y 4 carriles para carreras de hasta 4 autos.
+También hay 68 circuitos listos para correr, y pistas de 3 y 4 carriles para carreras de hasta 4 autos.
 
 <img src="powacarsbattle/pista.jpg" alt="Pista de cuatro carriles armada sobre el pasto, vista desde arriba" width="100%">
 
@@ -30,9 +30,15 @@ Y se decora: tribunas con público, boxes, torre, podio, carteles, árboles y un
 
 ## Rally
 
-Tierra, barro, lomas y vados con agua. Cada piso pide otro auto y otras gomas.
+Tierra, barro, nieve, lomas y vados con agua. Cada piso pide otro auto y otras gomas.
 
 <img src="powacarsbattle/rally.jpg" alt="Una camioneta y un buggy cruzando un vado con agua a la par" width="100%">
+
+<img src="powacarsbattle/nieve.jpg" alt="Una camioneta y un buggy en una curva nevada, con pinos a los costados" width="100%">
+
+Entre los diez circuitos hay puentes de troncos y saltos sobre el arroyo. Y en Contrarreloj salen de a uno: gana el que tarda menos.
+
+<img src="powacarsbattle/puente.jpg" alt="Dos autos cruzando un puente de troncos, con la nieve al fondo" width="100%">
 
 ## Stunts de todo tipo
 
@@ -97,7 +103,7 @@ Un circuito, un auto prestado y tres metas. Si cumplís varios días seguidos, h
 </tr>
 </table>
 
-## 94 autos para coleccionar
+## 106 autos para coleccionar
 
 De fórmulas y clásicos nacionales a un colectivo fileteado, un yacaré y un mate con ruedas.
 Salen en sobres y latas, o se los ganás a tus rivales.
@@ -108,9 +114,17 @@ Y 26 clásicos con carrocería propia: europeos, de barrio, americanos y japones
 
 <img src="powacarsbattle/autos_nuevos.jpg" alt="Dieciséis de los autos nuevos, con su nombre y su rareza" width="100%">
 
+Y doce leyendas del rally, de los clásicos a los 90.
+
+<img src="powacarsbattle/autos_rally.jpg" alt="Los doce autos de rally, con su nombre y su rareza" width="100%">
+
 Y siete monster trucks de invento propio, los reyes del barro.
 
 <img src="powacarsbattle/barro.jpg" alt="Un monster truck con forma de tatú en el barro, con charcos y pasto a los costados" width="100%">
+
+¿Te falta uno? Cada colección tiene su propio sobre, y los que no tenés salen más seguido.
+
+<img src="powacarsbattle/sobres.jpg" alt="La Tienda, con un sobre por cada colección y cuántos autos tenés" width="100%">
 
 ## Tu colección vive en un barrio
 
