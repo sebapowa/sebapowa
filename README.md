@@ -103,7 +103,7 @@ Un circuito, un auto prestado y tres metas. Si cumplís varios días seguidos, h
 </tr>
 </table>
 
-## 122 autos para coleccionar
+## 138 autos para coleccionar
 
 De fórmulas y clásicos nacionales a un colectivo fileteado, un yacaré y un mate con ruedas.
 Salen en sobres y latas, o se los ganás a tus rivales.
@@ -121,6 +121,10 @@ Y doce leyendas del rally, de los clásicos a los 90.
 Y los de póster: japoneses de los 90 y superdeportivos.
 
 <img src="powacarsbattle/autos_poster.jpg" alt="Dieciséis autos nuevos, japoneses de los 90 y superdeportivos, con su nombre y su rareza" width="100%">
+
+Y los de los domingos: carreras argentinas y clásicos alemanes.
+
+<img src="powacarsbattle/autos_carreras.jpg" alt="Dieciséis autos nuevos, de carreras argentinas y alemanes, con su nombre y su rareza" width="100%">
 
 Y siete monster trucks de invento propio, los reyes del barro.
 
