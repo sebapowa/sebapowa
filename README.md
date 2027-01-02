@@ -32,7 +32,7 @@ Y se decora: tribunas con público, boxes, torre, podio, carteles, árboles y un
 
 Tierra, barro, lomas y vados con agua. Cada piso pide otro auto y otras gomas.
 
-<img src="powacarsbattle/rally.jpg" alt="Dos monster trucks cruzando un vado con agua a la par" width="100%">
+<img src="powacarsbattle/rally.jpg" alt="Una camioneta y un buggy cruzando un vado con agua a la par" width="100%">
 
 ## Stunts de todo tipo
 
@@ -110,7 +110,7 @@ Y 26 clásicos con carrocería propia: europeos, de barrio, americanos y japones
 
 Y siete monster trucks de invento propio, los reyes del barro.
 
-<img src="powacarsbattle/barro.jpg" alt="Un monster truck con forma de tatú y otro con forma de carroza, en el barro" width="100%">
+<img src="powacarsbattle/barro.jpg" alt="Un monster truck con forma de tatú en el barro, con charcos y pasto a los costados" width="100%">
 
 ## Tu colección vive en un barrio
 
