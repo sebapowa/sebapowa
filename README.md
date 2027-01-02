@@ -157,6 +157,10 @@ Y siete monster trucks de invento propio, los reyes del barro.
 
 <img src="powacarsbattle/sobres.jpg" alt="La Tienda, con un sobre por cada colección y cuántos autos tenés" width="100%">
 
+Y para encontrarlos, un buscador: por nombre, colección, categoría o rareza, y ordenados por lo que quieras.
+
+<img src="powacarsbattle/buscador.jpg" alt="Todos los autos juntos, con el buscador arriba, ordenados por velocidad" width="100%">
+
 ## Tu colección vive en un barrio
 
 Una maqueta para armar con calles, casas y negocios, donde tus autos salen a pasear de día y de noche.
