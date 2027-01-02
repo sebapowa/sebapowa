@@ -112,7 +112,7 @@ Un circuito, un auto prestado y tres metas. Si cumplís varios días seguidos, h
 </tr>
 </table>
 
-## 202 autos para coleccionar
+## 218 autos para coleccionar
 
 De fórmulas y clásicos nacionales a un colectivo fileteado, un yacaré y un mate con ruedas.
 Salen en sobres y latas, o se los ganás a tus rivales.
@@ -148,6 +148,8 @@ Y los clásicos brasileños, con los compactos europeos más picantes.
 <img src="powacarsbattle/autos_playa.jpg" alt="Dieciséis autos nuevos, clásicos brasileños y compactos europeos, con su nombre y su rareza" width="100%">
 
 <img src="powacarsbattle/autos_nonna.jpg" alt="Dieciséis autos nuevos, chatas embarradas e italianos clásicos, con su nombre y su rareza" width="100%">
+
+<img src="powacarsbattle/autos_te.jpg" alt="Dieciséis autos nuevos, ingleses y franceses clásicos, con su nombre y su rareza" width="100%">
 
 Y siete monster trucks de invento propio, los reyes del barro.
 
